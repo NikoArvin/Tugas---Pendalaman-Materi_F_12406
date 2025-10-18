@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <title>Reservation Hotel Room</title>
+</head>
+<body>
+    <h1>Reservation Hotel Room</h1>
+    <form>
+        <fieldset style="width: 300px; padding: 10px">
+            <legend>Personal Date</legend>
+            <ol>
+                <li>
+                    <label for="name">Name</label><br />
+                    <input type="text" id="name" name="name" size="30" />
+                </li>
+                <li>
+                    <label for="gender">Gender</label><br />
+                    <input type="text" id="gender" name="gender" size="30" />
+                </li>
+                <li>
+                    <label for="email">Email Address</label>
+                    <input type="text" id="email" name="email" size="30" />
+                </li>
+                <li>
+                    <label for="telp">Nomor Telepon</label>
+                    <input type="tel" id="telp" name="telp" size="30" />
+                </li>
+            </ol>
+        </fieldset>
+        <p>Reservation Room form</p>
+        <ol>
+            <li>
+                <label for="resv">Reservation Name</label> <br />
+                <input type="text" id="resv" name="resv" size="30" />
+            </li>
+            <li>
+                <label for="book">Booking Date</label> <br />
+                <input type="text" id="book" name="book" size="30" />
+            </li>
+            <li>Room Type <br />
+                <select id="room" name="room" >
+                    <option value="reguler">Reguler</option>
+                    <option value="deluxe">Deluxe</option>
+                </select>
+            </li>
+            <li>Bed Type<br />
+                <select id="type" name="type">
+                    <option value="Single">Single bed</option>
+                    <option value="Double">Double bed</option>
+                </select>
+            </li>
+            <li>Breakfast</li>
+                <label for="with"><input type="radio" id="with" name="breakfast" value="Whit" />With Breakfast</label>
+                <label for="without"><input type="radio" id="without" name="breakfast" value="Whitout" />Without Breakfast</label>
+        </ol>
+        <fieldset style="width: 300px;">
+                <legend><strong>Payment</strong></legend>
+                <ol>
+                    <li>Check in date</li>
+                    <input type="text" id="tglCheckIn" size="30" />
+                    <li>Checkout date</li>
+                    <input type="text" id="tglCheckOut" size="30" />
+                    <li>Payment Method</li>
+                    <select id="method" name="method">
+                        <option value="Cash">Cash</option>
+                        <option value="Transfer">Transfer</option>
+                        <option value="Qris">Qris</option>
+                    </select>
+                </ol>
+        </fieldset>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
